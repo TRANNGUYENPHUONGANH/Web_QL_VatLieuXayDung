@@ -3,7 +3,6 @@ import ApiError from '~/utils/ApiError'
 import { StatusCodes } from 'http-status-codes'
 import { LIMIT_COMMON_FILE_SIZE, ALLOW_COMMON_FILE_TYPES } from '~/utils/validator'
 
-// Kiểm tra file hợp lệ
 const customFileFilter = (req, file, callback) => {
   if (!ALLOW_COMMON_FILE_TYPES.includes(file.mimetype)) {
     const errorMessage = 'File không hợp lệ, chỉ chấp nhận file jpg, jpeg và png'
@@ -13,7 +12,6 @@ const customFileFilter = (req, file, callback) => {
   return callback(null, true)
 }
 
-// upload file
 const uploadMulter = multer({
   limit: { fileSize: LIMIT_COMMON_FILE_SIZE },
   fileFilter: customFileFilter

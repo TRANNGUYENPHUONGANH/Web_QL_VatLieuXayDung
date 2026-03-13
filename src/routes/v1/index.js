@@ -8,6 +8,9 @@ import { couponRoute } from './conpouRoute'
 import { orderRoute } from './orderRoute'
 import { paymentRoute } from './paymentRoute'
 import { dashboardRoute } from './doashbardRoute'
+import { reviewRoute } from './reviewRoute'
+import { contactRoute } from './contactRoute'
+import { articleRoute } from './articleRoute'
 
 const Router = exprress.Router()
 
@@ -23,5 +26,8 @@ Router.use('/coupons', couponRoute)
 Router.use('/orders', orderRoute)
 Router.use('/payments', paymentRoute)
 Router.use('/dashboard', dashboardRoute)
+Router.use('/reviews', reviewRoute)
+Router.use('/contacts', contactRoute)
+Router.use('/articles', articleRoute)
 
 export const APIS_V1 = Router

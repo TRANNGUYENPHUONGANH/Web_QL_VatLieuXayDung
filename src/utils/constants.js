@@ -45,6 +45,24 @@ export const STATUS_ORDER = {
   CANCELLED: 'CANCELLED'
 }
 
+export const STATUS_REVIEW = {
+  ACTIVE: 'active',
+  INACTIVE: 'inactive'
+}
+
+export const STATUS_CONTACT = {
+  NEW: 'NEW',
+  PENDING: 'PENDING',
+  RESOLVED: 'RESOLVED',
+  SPAM: 'SPAM'
+}
+
+export const STATUS_ARTICLE = {
+  DRAFT: 'draft',
+  PUBLISHED: 'published',
+  HIDDEN: 'hidden'
+}
+
 export const WHITELIST_DOMAINS = [
   'http://localhost:5173'
 ]

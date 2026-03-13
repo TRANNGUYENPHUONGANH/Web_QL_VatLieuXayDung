@@ -23,17 +23,12 @@ const START_SERVER = () => {
 
   app.use('/v1', APIS_V1)
 
-  // app.get('/', (req, res) => {
-  //   res.end('<h1>Xin Chao</h1>')
-  // })
-
   app.use(errorHandlingMiddleware)
 
   app.listen(env.LOCAL_DEV_APP_PORT, env.LOCAL_DEV_APP_HOST, () => {
     console.log(`Xin chào ${env.AUTHOR}, Server đang chạy thành công trên cổng: http://${env.LOCAL_DEV_APP_HOST}:${env.LOCAL_DEV_APP_PORT}/ `)
   })
 
-  // clean up trước khi dừng server
   exitHook(() => {
     console.log('Server đang tắt')
     CLOSE_DB()
@@ -41,7 +36,6 @@ const START_SERVER = () => {
   })
 }
 
-// Khi kết nối thành công tới database mới chạy server backend lên
 (async () => {
   try {
     console.log('Đang kết nối tới mongoDB cloud atlas')

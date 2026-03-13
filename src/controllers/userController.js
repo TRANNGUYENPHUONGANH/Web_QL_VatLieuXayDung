@@ -35,7 +35,7 @@ const login = async (req, res, next) => {
       httpOnly: true,
       secure: true,
       sameSite: 'none',
-      maxAge: ms('14 days')
+      maxAge: ms('1h')
     })
 
     res.cookie('refreshToken', result.refreshToken, {
